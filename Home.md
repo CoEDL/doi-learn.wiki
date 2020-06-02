@@ -7,6 +7,8 @@ As well as linking to papers or journal articles, they can also be used to link 
 
 ## How to make them? 
 
+### Minting
+
 Making DOIs is referred to as `minting`. There are many minting services. The Australian Research Data Commons is a service which provides free minting for people with AAF credentials.
 https://documentation.ardc.edu.au/display/DOC/My+DOIs+-+DOI+Query+Tool
 
@@ -14,6 +16,8 @@ I have been using Zenodo to mint, because it has a good integration with GitHub 
 
 Other options for hosting data: https://www.nature.com/sdata/policies/repositories#general
 
+
+### Requirements
 
 In brief, this is how to mint a DOI for software in a GitHub repository, and there's a link to the worksheet for the full details. 
 
@@ -31,21 +35,24 @@ Log into Zenodo with your GitHub account, connect, then you'll see a list of you
 
 The toggle tells Zenodo to watch the repository and when a release is made, Zenodo will download a zip of the code and mint a DOI. Scroll through your repos to find the one you want to preserve and turn that toggle on.
 
+
+### Make a release 
+
 Go back to GitHub, make a release in that repo. This creates a zip of the code, tagged with the release number. This release has it's own URL, which you could publish (https://github.com/CoEDL/doi-learn/releases/tag/0.1) but making a DOI is more better. 
 ![](images/github-release.png)
-
 
 Jump back to Zenodo to see the results.
 
 ![](images/zenodo-release.png)
 
-
 Sometimes Zenodo times out.. rather than deleting the release and recreating it, you can attempt to redeliver the webhook. 
 
 ![](images/redeliver.png)
 
-After creating a DOI, fix the metadata.. 
+After creating a DOI, fix the metadata.
 
+
+### Newer version
 
 Now, the magic.. create a new release in the repository, and Zenodo will update the DOI. You can reference using the master DOI number, or a specific DOI for particular versions. Neat!
 
