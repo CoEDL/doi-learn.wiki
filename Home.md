@@ -45,12 +45,9 @@ Jump back to Zenodo to see the results.
 
 ![](images/zenodo-release.png)
 
-Sometimes Zenodo times out.. rather than deleting the release and recreating it, you can attempt to redeliver the webhook. 
-
-![](images/redeliver.png)
-
 After creating a DOI, fix the metadata.
 
+Then you can copy and publish the DOI.
 
 ### Newer version
 
@@ -66,3 +63,7 @@ Now, the magic.. create a new release in the repository, and Zenodo will update 
 ## Tips 
 
 Create a `.zenodo.json` file in the root of your project and define metadata there.
+
+Sometimes Zenodo times out.. rather than deleting the release and recreating it, you can attempt to redeliver the webhook. 
+
+![](images/redeliver.png)
