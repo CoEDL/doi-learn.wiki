@@ -32,17 +32,17 @@ Log into Zenodo with your GitHub account, connect, then you'll see a list of you
 The toggle tells Zenodo to watch the repository and when a release is made, Zenodo will download a zip of the code and mint a DOI. Scroll through your repos to find the one you want to preserve and turn that toggle on.
 
 Go back to GitHub, make a release in that repo. This creates a zip of the code, tagged with the release number. This release has it's own URL, which you could publish (https://github.com/CoEDL/doi-learn/releases/tag/0.1) but making a DOI is more better. 
-![](github-release.png)
+![](docs/github-release.png)
 
 
 Jump back to Zenodo to see the results.
 
-![](zenodo-release.png)
+![](docs/zenodo-release.png)
 
 
 Sometimes Zenodo times out.. rather than deleting the release and recreating it, you can attempt to redeliver the webhook. 
 
-![](redeliver.png)
+![](docs/redeliver.png)
 
 After creating a DOI, fix the metadata.. 
 
