@@ -52,6 +52,10 @@ Now, the magic.. create a new release in the repository, and Zenodo will update 
 ![](images/newer_version.png)
 
 
+## Full guide
+
+[See the "Making Your Code Citable" guide on GitHub.](https://guides.github.com/activities/citable-code/)
+
 ## Tips 
 
-create a `.zenodo.json` file in the root of your project and define metadata
+Create a `.zenodo.json` file in the root of your project and define metadata there.
