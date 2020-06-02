@@ -47,10 +47,9 @@ Sometimes Zenodo times out.. rather than deleting the release and recreating it,
 After creating a DOI, fix the metadata.. 
 
 
+Now, the magic.. create a new release in the repository, and Zenodo will update the DOI. You can reference using the master DOI number, or a specific DOI for particular versions. Neat!
 
-Now, the magic.. create a new release in the repository, and Zenodo will update the DOI. You can reference using the master DOI number, or a spewcific one for particular versions. Neat!
-
-
+![](images/newer_version.png)
 
 
 ## Tips 
