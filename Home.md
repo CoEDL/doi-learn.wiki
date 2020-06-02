@@ -39,6 +39,7 @@ The toggle tells Zenodo to watch the repository and when a release is made, Zeno
 ### Make a release 
 
 Go back to GitHub, make a release in that repo. This creates a zip of the code, tagged with the release number. This release has it's own URL, which you could publish (https://github.com/CoEDL/doi-learn/releases/tag/0.1) but making a DOI is more better. 
+
 ![](images/github-release.png)
 
 Jump back to Zenodo to see the results.
