@@ -10,7 +10,7 @@ As well as linking to papers or journal articles, they can also be used to link 
 ### Minting
 
 Making DOIs is referred to as `minting`. There are many minting services. The Australian Research Data Commons is a service which provides free minting for people with AAF credentials.
-https://documentation.ardc.edu.au/display/DOC/My+DOIs+-+DOI+Query+Tool
+https://ardc.edu.au/services/ardc-identifier-services/ardc-datacite-doi-service/
 
 I have been using Zenodo to mint, because it has a good integration with GitHub (where our software has been published) and has options for hosting data. And they have a good step-by-step worksheet for reminding me how to do it each time.
 
